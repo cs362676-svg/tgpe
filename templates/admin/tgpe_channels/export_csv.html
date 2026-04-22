@@ -1,0 +1,15 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<h1>Экспорт выбранных постов в CSV для Pinterest</h1>
+<form method="post">
+    {% csrf_token %}
+    <input type="hidden" name="post_ids" value="{{ post_ids }}">
+    <div>
+        <label for="board_name">Название доски Pinterest:</label>
+        <input type="text" name="board_name" id="board_name" required>
+    </div>
+    <br>
+    <p>Будет экспортировано {{ posts|length }} постов.</p>
+    <input type="submit" value="Сгенерировать CSV">
+</form>
+{% endblock %}

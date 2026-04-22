@@ -1,0 +1,17 @@
+[0;1;32m●[0m postgresql@14-main.service - PostgreSQL Cluster 14-main
+     Loaded: loaded (/lib/systemd/system/postgresql@.service; enabled; vendor preset: enabled)
+     Active: [0;1;32mactive (running)[0m since Wed 2026-04-22 00:22:31 MSK; 2min 2s ago
+   Main PID: 349090 (postgres)
+      Tasks: 7 (limit: 9455)
+     Memory: 29.8M
+     CGroup: /system.slice/system-postgresql.slice/postgresql@14-main.service
+             ├─349090 /usr/lib/postgresql/14/bin/postgres -D /var/lib/postgresql/14/main -c config_file=/etc/postgresql/14/main/postgresql.conf
+             ├─349092 postgres: 14/main: checkpointer
+             ├─349093 postgres: 14/main: background writer
+             ├─349094 postgres: 14/main: walwriter
+             ├─349095 postgres: 14/main: autovacuum launcher
+             ├─349096 postgres: 14/main: stats collector
+             └─349097 postgres: 14/main: logical replication launcher
+
+апр 22 00:22:29 milenashop.ru systemd[1]: Starting PostgreSQL Cluster 14-main...
+апр 22 00:22:31 milenashop.ru systemd[1]: Started PostgreSQL Cluster 14-main.
